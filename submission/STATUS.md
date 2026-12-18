@@ -12,6 +12,9 @@
   - LinkedIn: https://www.linkedin.com/in/atharvawani2620
   - Additional: Adaption Measure URL
 
+## Public GitHub
+- https://github.com/atharva2620/custom-domain-adapted-model-release (public)
+
 ## Remaining
 1. Rotate HF write token (was pasted in chat)
 2. Optional: LinkedIn post about the project (bonus credits; form already locked)
