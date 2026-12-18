@@ -1,0 +1,36 @@
+# Secrets & local credentials
+.env
+.env.*
+!.env.example
+**/kaggle.json
+**/credentials.json
+**/*token*
+**/*.pem
+**/*.key
+
+# Large model weights (hosted on HF + Kaggle instead)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.onnx
+*.gguf
+exports/**/*.zip
+exports/hf_model/
+exports/kaggle_dataset/adapter_model.safetensors
+
+# Caches & OS
+.cache/
+**/__pycache__/
+*.pyc
+.DS_Store
+.huggingface/
+exports/hf_model/.cache/
+
+# Browser automation scratch (not part of the project)
+data/_inject_*
+
+# Editor / agent noise
+.idea/
+.vscode/
+*.swp
